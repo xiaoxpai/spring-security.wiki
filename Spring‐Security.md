@@ -67,6 +67,7 @@ Spring-Security 是一个强大且高度可定制的**身份验证**和**访问�
  
 2. **配置安全策略**:
    - 创建一个配置类，使用 `@EnableWebSecurity` 注解，并继承 `WebSecurityConfigurerAdapter`，重写其方法来配置安全策略。
+     ❗  ❗  ❗ 注意： 后续版本已废弃该方法 `WebSecurityConfigurerAdapter`，可以注册一个Bean对象SecurityFilterChain
 3. **定义身份验证和授权规则**:
    - 使用 `HttpSecurity` 对象定义 URL 访问规则、表单登录配置、CSRF 防护等。
 4. **实现 UserDetailsService**:
